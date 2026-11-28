@@ -674,7 +674,7 @@
       const isExpanded = surpriseButton.getAttribute("aria-expanded") === "true";
       surpriseButton.setAttribute("aria-expanded", String(!isExpanded));
       surpriseNote.hidden = isExpanded;
-      surpriseButton.lastChild.textContent = isExpanded ? " Buka kejutan" : " Tutup kejutan";
+      surpriseButton.lastChild.textContent = isExpanded ? "Wish" : "Wish";
     });
 
     document.querySelector("#celebrate-button").addEventListener("click", () => {
